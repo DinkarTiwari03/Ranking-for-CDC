@@ -1,0 +1,299 @@
+.student-card {
+  background: #f8f9fa;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.rank-badge-container {
+  flex-shrink: 0;
+}
+
+.rank-badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.rank-badge.gold {
+  background: linear-gradient(135deg, #ffd700, #ffed4e);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+}
+
+.rank-badge.silver {
+  background: linear-gradient(135deg, #c0c0c0, #e8e8e8);
+  box-shadow: 0 4px 15px rgba(192, 192, 192, 0.4);
+}
+
+.rank-badge.bronze {
+  background: linear-gradient(135deg, #cd7f32, #daa520);
+  box-shadow: 0 4px 15px rgba(205, 127, 50, 0.4);
+}
+
+.rank-badge.default {
+  background: linear-gradient(135deg, #6c757d, #495057);
+  box-shadow: 0 4px 15px rgba(108, 117, 125, 0.4);
+}
+
+.student-info {
+  flex: 1;
+}
+
+.student-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 0.25rem;
+}
+
+.student-department {
+  color: #718096;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.problems-summary {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #6c757d, #495057);
+  border-radius: 15px;
+  color: white;
+}
+
+.total-count {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.total-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.platform-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.platform-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: #f7fafc;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.platform-item:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+  border-color: #6c757d;
+}
+
+.platform-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.platform-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.platform-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.problem-count {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #495057;
+  background: #e9ecef;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+}
+
+.progress-bar {
+  margin-top: 1rem;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-segments {
+  display: flex;
+  height: 100%;
+}
+
+.progress-segment {
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.progress-segment.hackerrank {
+  background: linear-gradient(90deg, #00ea64, #00d956);
+}
+
+.progress-segment.leetcode {
+  background: linear-gradient(90deg, #ffa116, #ff8c00);
+}
+
+.progress-segment.geeksforgeeks {
+  background: linear-gradient(90deg, #0f9d58, #0d7d47);
+}
+
+/* Fallback for missing icons */
+.platform-icon {
+  background: #6c757d;
+  color: white;
+}
+
+.card-actions {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.sync-button {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 100px;
+  justify-content: center;
+}
+
+.sync-button:hover:not(:disabled) {
+  background: #495057;
+  transform: translateY(-2px);
+}
+
+.sync-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.sync-icon {
+  font-size: 1rem;
+  animation: none;
+}
+
+.sync-button:hover .sync-icon {
+  animation: rotate 0.5s ease-in-out;
+}
+
+.sync-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.last-updated {
+  font-size: 0.8rem;
+  color: #6c757d;
+  font-style: italic;
+}
+
+.sync-message {
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.sync-message.success {
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.sync-message.info {
+  color: #0c5460;
+  background-color: #d1ecf1;
+  border: 1px solid #bee5eb;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .student-card {
+    padding: 1rem;
+  }
+  
+  .card-header {
+    gap: 0.75rem;
+  }
+  
+  .rank-badge {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+  
+  .student-name {
+    font-size: 1.2rem;
+  }
+  
+  .total-count {
+    font-size: 2rem;
+  }
+}
